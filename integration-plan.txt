@@ -1,0 +1,306 @@
+MADASMATHS INTEGRATION: ONE ORDERED PLAN
+========================================
+Made 2026-12-04 from the two practice plans:
+  - "MadAsMaths Integration - Practice plan" (the techniques booklet,
+    integration_structured_exam_questions_part_i.pdf)
+  - "MadAsMaths Integration (other booklets) - Practice plan"
+All files are in ~/Downloads/School/Maths/MADAS/1. Maths/1. Pure/Year 2/Ch11 — Integration/
+
+Work straight down this file. Tick each box and write the mark next to it:
+  ✓ = right first time   S = slip   M = method (didn't know or picked the wrong one)
+
+Short names used below
+  TECH   = integration_structured_exam_questions_part_i  (the techniques booklet)
+  TRAP   = integration_numerical                         (trapezium rule)
+  AREA   = integration_areas
+  DE1    = odes_separable_no_context                     (differential equations, no context)
+  PARAM  = parametric_integration_exam_questions
+  DE2    = odes_context_modelling                        (differential equations in context)
+  MIX    = integration_indefinite_mix                    (378 integrals, for method spotting)
+
+In the exam booklets a letter means a section: A7 = section A, question 7.
+"bk" = the backup question to do if you get an M.
+
+
+THE RULES (same for every booklet)
+----------------------------------
+  ✓  Go on to the next question.
+  S  Go on. Add the slip to the tally in the techniques plan (§5).
+     Same slip twice: write that check at the top of your page.
+  M  1. Read the answer or ask for a hint.
+     2. Do the backup (bk) straight away. For exam-booklet questions with no
+        backup, do 3-4 questions from the drill booklet for that technique
+        (integration_by_substitution, _by_parts, _partial_fractions,
+        _by_trigonometric_identities, _by_reverse_chain_rule).
+     3. Redo the original question 3 days later. Write the date next to it.
+     4. Log it with /log-mistake.
+  Band check: 2 Ms in your last 5 questions -> stop going forward and clear
+  the backups and redos first.
+  Aim: about 80% ✓.
+
+Before using any integral: differentiate your answer in your head, change
+limits AND dx in a substitution, draw the u / v' / u' / v box for by parts,
+check partial fraction constants with one value of x, keep the modulus
+signs in ln.
+
+
+ALREADY DONE
+------------
+  [x] Placement check: Q1 ✓, Q2 ✓, Q4 M, Q8 S, Q11 ✓, Q15 ✓, Q18 ✓
+  [x] Textbook 11G (partial fractions), then TECH Q6, Q12 (S)
+  [x] TECH Q27 ✓   [x] TECH Q28 ✓   [x] TECH Q29 ✓
+
+FIXED DATE
+  [ ] SUN 6 DEC: redo TECH Q4 (partial fractions -> ln). Do it in whatever
+      session you are on that day, before the new questions.
+
+
+=====================================================================
+PHASE 1: TECHNIQUES TO THE END OF ***+  (6 sessions, every day)
+Every exam booklet later needs substitution, by parts and partial
+fractions, so don't start Phase 2 until this is done.
+=====================================================================
+
+Session 1 (TECH *** band, finish it)
+  [ ] TECH 39   ∫ ln x dx by parts, as 1 × ln x, u = ln x            bk 61
+  [ ] TECH 43   partial fractions with a repeated factor (2x−1)²     bk 47
+  [ ] TECH 44   the SECOND Q44, on p.29: by parts, then "hence"      bk 64
+
+Session 2 (TECH ***+ band starts)
+  [ ] TECH 49   u = eˣ + 1 leaves a top-heavy fraction in u          bk 53
+  [ ] TECH 52   expand, then identities on every term                bk 59
+  [ ] TECH 54   cos³x = (1 − sin²x) cos x, u = sin x                 bk 150
+
+Session 3
+  [ ] TECH 55   same integral by substitution AND by parts; show they match
+  [ ] TECH 63   sin² with limits, double angle formula               bk 137
+  [ ] TECH 65   u = √x, then partial fractions in u                  bk 72
+
+Session 4
+  [ ] TECH 68   spot d/dx(eˣ tan x)                                  bk 132
+  [ ] TECH 71   x sec²x by parts, leaves ∫ tan x = ln sec x          bk 79
+  [ ] TECH 74   x³ e^(x²): u = x² first, then by parts               bk 122
+
+Session 5
+  [ ] TECH 78   prove the triple angle identity, integrate sin³x     bk 147
+  [ ] TECH 83   area with letters, (x − a)(x − b)⁴, by parts         bk 239
+  [ ] TECH 87   sec⁴x = sec²x(1 + tan²x), u = tan x                  bk 42
+
+Session 6 (trapezium rule booklet, section A only)
+  [ ] TRAP A4   (p.6)  improve the estimate; say WHY it's over/under (bends up or down)
+  [ ] TRAP A13  (p.13) reuse the estimate for a shifted integral (+3 inside)
+  [ ] TRAP A15  (p.15) e^(tan²x) -> e^(sec²x) using 1 + tan² = sec²
+  [ ] TRAP A18  (p.18) cos²x estimate -> sin²x via the identity
+  [ ] TRAP A21  (p.21) work backwards to the integer a
+
+  CHECKPOINT before Phase 2: every M from Phase 1 has had its backup done
+  and its 3-day redo booked.
+
+
+=====================================================================
+PHASE 2: ALTERNATE DAYS  (T = techniques day, E = exam-booklet day)
+Order: T1, E1, T2, E2, T3, E3 ... T13, E13, then E14, E15.
+
+Start EVERY session in Phase 2 with 10 integrals from MIX:
+name the method only (about 1 minute total), check the answers,
+then fully work out any you named wrong.
+
+Exam booklets rotate in this order: AREA -> DE1 -> PARAM -> DE2.
+=====================================================================
+
+T1  (TECH **** band)
+  [ ] TECH 96   x = sin θ substitution, answer with π                bk 133
+  [ ] TECH 99   x cos²x: identity first, then by parts               bk 207
+  [ ] TECH 103  find k when the integral is a logarithm              bk 40
+
+E1  AREA (1 of 3)
+  [ ] AREA A3   (p.4)  curve and a line segment: subtract the triangle
+  [ ] AREA A4   (p.5)  between two curves, 3 d.p. (calculator)
+  [ ] AREA A7   (p.8)  area by parts, x cos x
+  [ ] AREA A9   (p.10) find k from P(k, k), then the area
+
+T2
+  [ ] TECH 107  u = √x, top-heavy in u: divide, then partial fractions   bk 92
+  [ ] TECH 109  the FIRST Q109, on p.74: multiply by (1 + cos x)         bk 203
+  [ ] TECH 113  (ln x)², by parts twice                                  bk 75
+
+E2  DE1 (1 of 3)
+  [ ] DE1 A7    (p.6)  separate, answer as y² = f(x)
+  [ ] DE1 A9    (p.7)  eˣ dy/dx = sin x / …, one side by parts
+  [ ] DE1 A13   (p.9)  partial fractions in y, rearrange to the given form
+  [ ] DE1 B32   (p.36) partial fractions in x, then use the condition
+
+T3
+  [ ] TECH 115  u = eˣ, then partial fractions                       bk 145
+  [ ] TECH 120  derive ∫ sec x dx (multiply by sec x + tan x)
+  [ ] TECH 121  hidden substitution, then repeated-factor partial fractions
+
+E3  PARAM (1 of 4)   Key idea: area = ∫ y (dx/dt) dt, limits changed to t
+  [ ] PARAM A5  (p.7)  t limits from where the curve meets the x-axis
+  [ ] PARAM A7  (p.9)  trig parametric area
+  [ ] PARAM B2  (p.12) curve + triangle: split the region
+  [ ] PARAM B8  (p.19) cycloid, area "with full justification"
+
+T4
+  [ ] TECH 123  d/dx(arctan x) via dx/dy, then ∫ arctan x by parts
+  [ ] TECH 127  sin 5x cos 3x, product to sum                        bk 252
+  [ ] TECH 132  differentiate ln(sec x + tan x), then "hence" by parts
+
+E4  DE2 (1 of 5)   Words -> DE: "proportional to" = k ×, decreasing = −k
+  [ ] DE2 A6    (p.8)  solve, then find k from a second condition
+  [ ] DE2 A13   (p.15) logistic dP/dt = P(1 − P): partial fractions, P the subject
+  [ ] DE2 A16   (p.18) food in an oven, Newton's cooling form
+  [ ] DE2 A17   (p.19) partial fractions with a t² factor, chemistry
+
+T5  (finish TECH ****)
+  [ ] TECH 149  substitution u = 1/x
+  [ ] TECH 153  answer in terms of a letter, a
+  [ ] TECH 156  sin⁴x, double angle twice                            bk 110
+
+E5  AREA (2 of 3)
+  [ ] AREA A12  (p.13) by substitution, x√(1 − 2x)
+  [ ] AREA A16  (p.18) where it meets the axis, then area with the line segment
+  [ ] AREA A17  (p.19) tangent through O, then area by parts
+  [ ] AREA A18  (p.20) x ln x by parts as an area
+
+T6  (TECH ****+ band: write "I'll use … because …" before each one)
+  [ ] TECH 159  √(1 + 4/x²), no substitution given
+  [ ] TECH 160  quadratic in cos x -> quadratic in u, partial fractions   bk 197
+  [ ] TECH 166  synoptic: odd function, f′, f⁻¹, then an area
+
+E6  DE1 (2 of 3)
+  [ ] DE1 B44   (p.42) partial fractions in y, show the given solution
+  [ ] DE1 B47   (p.44) e^(x+y) = eˣeʸ, then by parts
+  [ ] DE1 B55   (p.50) cos² on the y side, answer as tan y = …
+  [ ] DE1 B60   (p.54) 1/sec y -> cos y, answer with e^(sin x)
+
+T7
+  [ ] TECH 173  e^(cos x) by parts using part (a)                     bk 189
+  [ ] TECH 177  substitution in (a), then by parts using (a)
+  [ ] TECH 183  complete the square, then the tan substitution (answer with π)
+
+E7  PARAM (2 of 4)
+  [ ] PARAM B10 (p.21) ellipse not centred at O: surd crossings, then t limits
+  [ ] PARAM B11 (p.22) bounded by the y-axis, symmetry; watch the sign
+  [ ] PARAM B14 (p.27) y = 3 sin 2t: product with dx/dt, then an identity
+  [ ] PARAM B17 (p.32) curve crosses itself: area of the loop
+
+T8  (finish TECH ****+)
+  [ ] TECH 191  numerator = A·(denominator) + B·(its derivative)      bk 304
+  [ ] TECH 204  log₁₀ -> ln, then by parts
+  [ ] TECH 208  same integral two ways: conjugate trick and t = tan x
+
+E8  DE2 (2 of 5)
+  [ ] DE2 A21   (p.23) dm/dt = k(6 − m)(3 − m), long-term behaviour of m
+  [ ] DE2 A24   (p.26) raindrop m dv/dt = mg − kv, terminal velocity
+  [ ] DE2 B8    (p.40) form the DE yourself ("difference from its maximum height")
+  [ ] DE2 B13   (p.45) rate in minus rate out, V on one side
+
+T9  MASTERY CHECK (techniques plan §7)
+  [ ] 10 UNSEEN questions from TECH Q91–215, picked at random (e.g. random
+      pages 60–170), not on the skip lists below. Exam conditions, no
+      method given. Name the method before starting each one.
+      Score: ___ / 10
+      9–10 ✓: techniques mastered. Keep the MIX method spotting going once a week.
+      8 or less: find the technique of each miss, redo the core TECH
+      questions of that technique, then do 5 more random ones.
+
+E9  AREA (3 of 3)
+  [ ] AREA A22  (p.25) cos 2x and sin x: trig equation, then the area
+  [ ] AREA A24  (p.28) two exponentials, exact intersection first
+  [ ] AREA A25  (p.29) bounded by the y-axis: integrate in y, or rectangle minus area
+  [ ] AREA A26  (p.30) sketch (ln x)² and ln x, then the area between them
+
+T10 (optional ***** stretch, good for TMUA/MAT; skip to E10 if not doing it)
+  [ ] TECH 217  partial fractions in u = 1 + cos x -> ln|cosec x − cot x|
+  [ ] TECH 223  1/(cos x sin²x), identities only
+  [ ] TECH 232  1/(1 + cos x)², half-angle form
+
+E10 DE1 (3 of 3)
+  [ ] DE1 B64   (p.57) cos³x on one side: the odd-power trick
+  [ ] DE1 B65   (p.58) partial fractions in y, answer as x = f(y)
+  [ ] DE1 B72   (p.65) find k from extra information about the gradient
+
+T11 (optional stretch)
+  [ ] TECH 237  u = 1/x turns it into minus itself, so it's 0
+  [ ] TECH 241  1/(cos x + √3 sin x)², harmonic form first
+  [ ] TECH 245  ∫ cos ax sin bx over [−π, π], product to sum
+
+E11 PARAM (3 of 4)
+  [ ] PARAM B21 (p.38) pendant design: rhombus minus the area inside the curve
+  [ ] PARAM B24 (p.44) x = ln(…): change ln 3 into t limits
+  [ ] PARAM C1  (p.54) normal to the curve, then an area using it
+  [ ] PARAM C9  (p.68) area between the curve and x = 10, top and bottom halves
+
+T12 (optional stretch)
+  [ ] TECH 252  sin x sin 2x sin 3x, product to sum twice
+  [ ] TECH 258  derivatives of eˣ sin x and eˣ cos x, then "hence"
+  [ ] TECH 259  ∫ sec³x by parts: it comes back as itself, solve for it
+
+E12 DE2 (3 of 5)
+  [ ] DE2 B20   (p.52) snowball: constant dV/dt, chain rule to dr/dt, solve
+  [ ] DE2 B23   (p.55) Newton's cooling, room temperature unknown
+  [ ] DE2 B28   (p.60) mould on a wall, logistic, formed from words
+  [ ] DE2 B33   (p.65) falling object with air resistance, formed from words
+
+T13 (optional stretch)
+  [ ] TECH 293  ∫₀^π x sin³x: triple angle, then by parts
+  [ ] TECH 303  ∫₀^(π/2) 1/(1 + tanⁿx), the x -> π/2 − x trick
+
+E13 PARAM (4 of 4)
+  [ ] PARAM C17 (p.76) sin 2θ term: double angle, then integrate
+  [ ] PARAM C19 (p.78) parametric area needing by parts (ln t)
+  [ ] PARAM C23 (p.83) cubic in t, several axis crossings: area of the loop
+
+E14 DE2 (4 of 5)
+  [ ] DE2 B35   (p.67) constant in-flow, out-flow ∝ V: the limiting volume
+  [ ] DE2 C4    (p.85) inverted cone: similar triangles for V(h), chain rule
+  [ ] DE2 C5    (p.86) tank, dV/dt linked to dx/dt
+
+E15 DE2 (5 of 5)
+  [ ] DE2 C9    (p.91) hemispherical tank, V(h) given: chain rule and solve
+  [ ] DE2 C13   (p.95) in-flow minus a √h leak, needs a substitution
+  [ ] DE2 C14   (p.97) balloon: surface area rate -> dr/dt, then solve
+
+
+=====================================================================
+PHASE 3: OPTIONAL EXAM-BOOKLET STRETCH (any order, once Phase 2 is clear)
+=====================================================================
+  [ ] AREA  A27   [ ] AREA A28 (geometric series of areas, links to Ch3)
+  [ ] AREA  A29   [ ] AREA A31   [ ] AREA A35
+  [ ] DE1   B74   [ ] DE1 B76    [ ] DE1 B85
+  [ ] PARAM C21   [ ] PARAM D4   [ ] PARAM D6
+  [ ] DE2   A25   [ ] DE2 A26    [ ] DE2 B38   [ ] DE2 B42 (tangent geometry)   [ ] DE2 C16
+  [ ] TRAP  A22 (n strips summed as a geometric series)
+
+
+DON'T DO THESE
+--------------
+Off the Edexcel Maths spec:
+  - TECH: inverse trig as standard integrals (176, 212, 219, 228, 244, 254,
+    256, 270, 274, 276, 284, 295, 313); quadratic-factor partial fractions
+    (81, 97 b/c, 98, 119a); improper integrals (249, 292, 306, 316, 332);
+    beyond A-level (279, 296, 298, 302, 318, 320, 327).
+  - TRAP: all of section B (Simpson's rule) and section C (mid-ordinate rule).
+  - AREA A14, PARAM B3, C13, C16, D3, D5: volumes of revolution (FM Core Pure 1).
+  - DE1 A15, A16 (y = ux) -> do in FP1 Ch9.
+    DE1 second-order DEs (B71, B79–81, B83, B86–88) -> do in Core Pure 2.
+Not worth the time:
+  - TECH "substitute u = the whole messy expression" puzzles (193, 194, 200, 210, 214, 281).
+  - TECH ** / *** "evaluate each of these" drills and plain repeats.
+  - DE1 section B Q1–30, unless you get an M on a DE1 core question.
+
+DRILL BOOKLETS (only when you get an M on that technique)
+  integration_basics (student version, mark with the answer version): missing 1/a, sin/cos signs
+  integration_by_reverse_chain_rule:      f′·fⁿ and f′/f types
+  integration_by_substitution / _by_parts / _partial_fractions / _by_trigonometric_identities
+  integration_by_a_special_manipulation:  the "add and subtract" trick for top-heavy fractions
+  integration_indefinite_mix:             the 10-a-day method spotting in Phase 2
+
+
+TOTALS
+------
+  Phase 1: 15 TECH + 5 TRAP = 20 questions (6 sessions)
+  Phase 2: 24 TECH + mastery check + 56 exam-booklet questions (28 sessions),
+           plus 11 optional ***** TECH
+  Phase 3: 18 optional stretch
